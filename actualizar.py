@@ -20,7 +20,8 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 
 
 def bajar(url):
-    req = urllib.request.Request(url, headers={"User-Agent": AGENTE})
+    req = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept": "text/html,application/json;q=0.9,*/*;q=0.8",
+                                               "Accept-Language": "es-ES,es;q=0.9"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.read()
@@ -83,8 +84,12 @@ def guardar(ruta, dato):
 def main():
     hoy = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Madrid")).date()
     carpeta = os.path.join(AQUI, "dias")
-    pagina = bajar(TIEMPO)
-    previsto = tiempo.leer(pagina.decode("utf-8", "replace"), hoy) if pagina else {}
+    try:   # si eltiempo.es falla, se guarda igualmente el boletín
+        pagina = bajar(TIEMPO)
+        previsto = tiempo.leer(pagina.decode("utf-8", "replace"), hoy) if pagina else {}
+    except Exception as e:
+        print("eltiempo.es no responde:", e)
+        previsto = {}
 
     # El boletín vigente y el de hoy (a veces se corrige por la mañana), y los días que falten del archivo.
     nuevos = {}
