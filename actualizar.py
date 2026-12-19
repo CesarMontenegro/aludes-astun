@@ -5,7 +5,7 @@
 - aludes.json: lo que lee el widget (hoy, mañana, los días siguientes y el historial).
 Solo usa la biblioteca estándar de Python.
 """
-import datetime, html, json, os, re, sys, urllib.request, zoneinfo
+import datetime, html, json, os, re, sys, time, urllib.error, urllib.request, zoneinfo
 
 import tiempo
 
@@ -22,12 +22,16 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 def bajar(url):
     req = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept": "text/html,application/json;q=0.9,*/*;q=0.8",
                                                "Accept-Language": "es-ES,es;q=0.9"})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return r.read()
-    except urllib.error.HTTPError as e:
-        if e.code == 404: return None
-        raise
+    for intento in range(3):   # a veces un servidor tarda: se reintenta
+        try:
+            with urllib.request.urlopen(req, timeout=45) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return None
+            if intento == 2 or e.code < 500: raise
+        except (urllib.error.URLError, TimeoutError):
+            if intento == 2: raise
+        time.sleep(10)
 
 
 def texto(v):
