@@ -1,0 +1,11 @@
+name: prueba
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://static-aludes.aragon.es/bulletins/latest/ES-AR_es_CAAMLv6.json https://bulletins-aludes.aragon.es/images/pro/danger-levels/level_1.png https://aludes.aragon.es/ https://www.eltiempo.es/astun.html; do
+            curl -s -o /dev/null -m 40 -A "Mozilla/5.0" -w "%{http_code} %{time_total}s $u\n" "$u" || echo "fallo $u"
+          done
+          curl -s -m 20 ipinfo.io/country || true
