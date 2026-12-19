@@ -1,6 +1,6 @@
 # Aludes Aspe-Somport
 
-Cada tarde, GitHub Actions guarda el [boletín de peligro de aludes de Aragón](https://aludes.aragon.es/) de la microrregión Aspe-Somport (ES-AR-03) y la previsión de [eltiempo.es para Astún](https://www.eltiempo.es/astun.html).
+Cada tarde, GitHub Actions guarda el [boletín de peligro de aludes de Aragón](https://aludes.aragon.es/) de la microrregión Aspe-Somport (ES-AR-03) y la previsión de [Open-Meteo](https://open-meteo.com/) para Astún (1660 m).
 
 - `dias/AAAA-MM-DD.json`: el boletín de cada día y la previsión que se dio la víspera.
 - `aludes.json`: lo que lee el widget del móvil.

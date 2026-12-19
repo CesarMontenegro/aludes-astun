@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Guarda cada día el boletín de aludes de Aragón para una microrregión y la previsión de eltiempo.es para Astún.
+"""Guarda cada día el boletín de aludes de Aragón para una microrregión y la previsión de Open-Meteo para Astún.
 
 - dias/AAAA-MM-DD.json: el boletín de ese día (resumido) y la previsión que se dio la víspera.
 - aludes.json: lo que lee el widget (hoy, mañana, los días siguientes y el historial).
@@ -7,12 +7,38 @@ Solo usa la biblioteca estándar de Python.
 """
 import datetime, html, json, os, re, sys, time, urllib.error, urllib.request, zoneinfo
 
-import tiempo
-
 REGION, NOMBRE = "ES-AR-03", "Aspe-Somport"
 BOLETIN = "https://static-aludes.aragon.es/bulletins/{d}/{d}_ES-AR_es_CAAMLv6.json"
 ULTIMO = "https://static-aludes.aragon.es/bulletins/latest/ES-AR_es_CAAMLv6.json"
-TIEMPO = "https://www.eltiempo.es/astun.html"
+TIEMPO = ("https://api.open-meteo.com/v1/forecast?latitude=42.81&longitude=-0.51&elevation=1660"   # Astún, 1660 m
+          "&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max"
+          "&timezone=Europe%2FMadrid&forecast_days=7")
+
+
+def cielo(c):
+    if c is None: return None
+    if c == 0: return "Despejado"
+    if c <= 2: return "Poco nuboso"
+    if c == 3: return "Cubierto"
+    if c <= 48: return "Niebla"
+    if c in (56, 57, 66, 67): return "Lluvia helada"
+    if c <= 57: return "Llovizna"
+    if c <= 65: return "Lluvia"
+    if c <= 77: return "Nevadas"
+    if c <= 82: return "Chubascos"
+    if c <= 86: return "Chubascos de nieve"
+    return "Tormenta"
+
+
+def prevision(dato):
+    """La previsión diaria de Open-Meteo, día a día, con las mismas claves de antes."""
+    d, out = dato["daily"], {}
+    r = lambda k, i: None if d[k][i] is None else round(d[k][i])
+    for i, f in enumerate(d["time"]):
+        out[f] = {"tmax": r("temperature_2m_max", i), "tmin": r("temperature_2m_min", i), "cielo": cielo(d["weather_code"][i]),
+                  "nieve": None if d["snowfall_sum"][i] is None else round(d["snowfall_sum"][i], 1), "viento": r("wind_speed_10m_max", i),
+                  "rachas": r("wind_gusts_10m_max", i), "prob": r("precipitation_probability_max", i), "fuente": "Open-Meteo"}
+    return out
 INICIO = datetime.date(2026, 11, 15)          # antes de esto no se busca en el archivo
 NIVEL = {"low": 1, "moderate": 2, "considerable": 3, "high": 4, "very_high": 5}
 AGENTE = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
@@ -88,11 +114,10 @@ def guardar(ruta, dato):
 def main():
     hoy = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Madrid")).date()
     carpeta = os.path.join(AQUI, "dias")
-    try:   # si eltiempo.es falla, se guarda igualmente el boletín
-        pagina = bajar(TIEMPO)
-        previsto = tiempo.leer(pagina.decode("utf-8", "replace"), hoy) if pagina else {}
+    try:   # si la previsión falla, se guarda igualmente el boletín
+        previsto = prevision(json.loads(bajar(TIEMPO)))
     except Exception as e:
-        print("eltiempo.es no responde:", e)
+        print("Open-Meteo no responde:", e)
         previsto = {}
 
     # El boletín vigente y el de hoy (a veces se corrige por la mañana), y los días que falten del archivo.
