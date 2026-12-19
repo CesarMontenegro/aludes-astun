@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-05",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-04T16:08:03Z",
+ "max": 1,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NE"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "few",
+   "estabilidad": "fair",
+   "clase": "slab",
+   "nivel": 1,
+   "desde": "2800",
+   "hasta": null
+  }
+ ],
+ "titular": "Es poco probable que se produzcan avalanchas.",
+ "actividad": "Con el enfriamiento, prácticamente ya no son posibles avalanchas de nieve húmeda.\nLas acumulaciones de nieve venteada antiguas se sitúan en particular al norte y al este y en altitud. En terreno pendiente y escarpado son posibles avalanchas de nieve seca de tamaño pequeño.\nEstas pueden de manera muy aislada ser desencadenadas sobre todo por una sobrecarga fuerte. Estos lugares peligrosos son raros y resultan fáciles de reconocer. Atención al peligro de ser arrastrados por un alud sobre despeñaderos.",
+ "manto": "El manto es escaso y delgado, y se encuentra presente a partir de 1500-1700 en laderas umbrías. Aquí, la humedad de estos días ha mojado la nieve de superficie incluso en umbrías altas, con la consiguiente formación de costras superficiales no portantes. La nieve seca la encontraremos solo en las cimas más altas, por encima de los 2700 o 2800 m.\nEn las laderas solanas, la nieve se encuentra en proceso de fusión-rehielo, con nieve húmeda a mediodía. En muchas sectores se muestra discontinua.",
+ "consejo": "Las condiciones son precarias para el esquí de montaña.\nSi hay espesor de nieve suficiente para esquiar, hay espesor suficiente para que haya aludes.\nEstate atento del peligro de aludes a pesar de la poca nieve. Precaución con los obstáculos (tiburones) enterrados.",
+ "tendencia": {
+  "tipo": "decreasing",
+  "texto": "El manto de nieve permanece estable.",
+  "fecha": "2026-12-06"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

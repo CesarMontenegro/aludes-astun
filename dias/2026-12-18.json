@@ -1,0 +1,51 @@
+{
+ "fecha": "2026-12-18",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-17T16:00:00Z",
+ "max": 2,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": "1900"
+  },
+  {
+   "nivel": 2,
+   "periodo": "all_day",
+   "desde": "1900",
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "NE",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 2,
+   "frecuencia": "few",
+   "estabilidad": "poor",
+   "clase": "slab",
+   "nivel": 2,
+   "desde": "1900",
+   "hasta": null
+  }
+ ],
+ "titular": "Con la nieve reciente, en el transcurso de la jornada el número y la extensión de los lugares peligrosos aumentará.",
+ "actividad": "Las nuevas acumulaciones de nieve venteada pueden desencadenarse fácilmente de manera accidental o, aisladamente, de manera natural. Estas se depositarán encima de capas desfavorables sobre todo en laderas umbrías inclinadas por encima de los 2200 m aproximadamente. Los lugares peligrosos se encuentran en particular en canales y cubetas. Los aludes son de manera aislada de tamaño mediano.",
+ "manto": "El viento del SE está formando placas blandas y en general pequeñas en amplios sectores W y N y serán especialmente peligrosas donde existía un manto previo más o menos continuo. Esto lo encontramos en laderas lisas, umbrías, altas y no muy erosionadas por el viento del norte de los días previos.\nEl manto viejo es continuo en orientaciones norte a partir de los 1700m, pero muy afectado por el viento con zonas de acumulación y zonas de erosión, con espesores entorno a los 20cm a 2000m, y unos 30-60cm a 2500m, localmente más. En orientaciones sur el manto es continuo a partir de los 2200m, aunque su distribución es muy variable en función de la pendiente. A la hora de emitir este boletín, tenemos  unos 10 cm de nieve reciente a 2000 m.",
+ "consejo": "Precaución con los obstáculos (tiburones) enterrados, el manto sigue siendo delgado.\nCircula con precaución en laderas a sotavento y con posible carga cruzada en terreno alpino.\nEvita canales y vaguadas con acumulaciones de nieve venteada sobre terreno trampa.",
+ "tendencia": {
+  "tipo": "increasing",
+  "texto": "El número y la dimensión de los lugares peligrosos aumentarán en el transcurso de la jornada.",
+  "fecha": "2026-12-19"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

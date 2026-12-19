@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-16",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-15T16:00:00Z",
+ "max": 1,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "NE"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "few",
+   "estabilidad": "fair",
+   "clase": "slab",
+   "nivel": 1,
+   "desde": "2500",
+   "hasta": null
+  }
+ ],
+ "titular": "Las acumulaciones de nieve venteada deberían evaluarse con cautela en laderas muy empinadas.",
+ "actividad": "Las acumulaciones de nieve venteada pueden desencadenarse de manera aislada y en general solo por sobrecargas fuertes en laderas umbrías muy inclinadas por encima de los 2500 m aproximadamente. Los lugares peligrosos se encuentran en particular en canales y cubetas y en las laderas umbrías protegidas del viento. Los aludes son solo de tamaño pequeño.",
+ "manto": "En general el manto es escaso e irregular. En umbrías se encuentra muy redistribuido por el viento del norte, alternan costras en general duras (en especial en los Valles Occidentales) con acumulaciones de nieve venteada viejas y bien estabilizadas. En solanas la poca nieve está helada a primera hora y transforma a lo largo del dia con la insolación.\nEl manto es continuo en orientaciones norte a partir de los 1700m, pero muy afectado por el viento con zonas de acumulación y zonas de erosión, con espesores entorno a los 20cm a 2000m, y unos 30-60cm a 2500m, localmente más. En orientaciones sur el manto es continuo a partir de los 2200m, aunque su distribución es muy variable en función de la pendiente, a mayor pendiente menor continuidad.",
+ "consejo": "Debido a la costra de hielo hay el peligro de resbalar y caer incluso en laderas moderadamente inclinadas.\nLas condiciones son precarias para el esquí de montaña.",
+ "tendencia": {
+  "tipo": "increasing",
+  "texto": "Con la intensificación de las precipitaciones, progresivo aumento del peligro de aludes.",
+  "fecha": "2026-12-17"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

@@ -1,0 +1,129 @@
+{
+ "fecha": "2026-12-19",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-18T16:04:49Z",
+ "max": 3,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "earlier",
+   "desde": null,
+   "hasta": "2100"
+  },
+  {
+   "nivel": 2,
+   "periodo": "earlier",
+   "desde": "2100",
+   "hasta": null
+  },
+  {
+   "nivel": 2,
+   "periodo": "later",
+   "desde": null,
+   "hasta": "2100"
+  },
+  {
+   "nivel": 3,
+   "periodo": "later",
+   "desde": "2100",
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "new_snow",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "earlier",
+   "tamano": 2,
+   "frecuencia": "few",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 2,
+   "desde": "2100",
+   "hasta": null
+  },
+  {
+   "tipo": "wet_snow",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "earlier",
+   "tamano": 1,
+   "frecuencia": "few",
+   "estabilidad": "very_poor",
+   "clase": "loose",
+   "nivel": 1,
+   "desde": null,
+   "hasta": "2100"
+  },
+  {
+   "tipo": "new_snow",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "later",
+   "tamano": 2,
+   "frecuencia": "some",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 3,
+   "desde": "2100",
+   "hasta": null
+  },
+  {
+   "tipo": "wet_snow",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "later",
+   "tamano": 1,
+   "frecuencia": "few",
+   "estabilidad": "very_poor",
+   "clase": "loose",
+   "nivel": 1,
+   "desde": null,
+   "hasta": "2100"
+  }
+ ],
+ "titular": "Con la intensificación de la precipitación, el peligro de aludes de nieve seca y de nieve húmeda aumentará progresivamente.",
+ "actividad": "Con la intensificación de la precipitación, son probables cada vez más numerosas avalanchas de nieve seca y húmeda de tamaño pequeño y mediano. En particular al norte y al este, los lugares peligrosos son más frecuentes y el peligro es mayor. En estos sectores, en zonas de salida a cota alta los aludes de nieve seca pueden alcanzar un tamaño mediano. Por debajo de los 2100 m aproximadamente son posibles avalanchas de nieve húmeda de tamaño pequeño. Los lugares peligrosos y la probabilidad de desencadenamiento aumentarán a partir de mediodía.",
+ "manto": "Por encima de los 2000, sobre el manto viejo de estructura muy variable se acumulan a esta hora unos  30 cm de nieve reciente. Esta nieve reciente está formando estructuras de placa y localmente, especialmente en terrenos  umbríos de base lisa, tiene mala cohesión con  la nieve antigua.\nEsta nieve antigua es muy variable, en general está formadas por diferentes costras y acumulaciones de nieve venteada. Bajo las costras, que pueden ser muy delgadas, el manto está facetado.\nEn laderas solanas, el manto previo era discontinuo hasta cotas altas.",
+ "consejo": "Las condiciones son desfavorables para las actividades de montaña. Limita la elección  de terreno si estás viendo más de 30 cm de nieve nueva.\nCon visibilidad limitada, el peligro de aludes es difícil de reconocer.",
+ "tendencia": {
+  "tipo": "increasing",
+  "texto": "Con la intensificación de las nevadas, claro aumento del peligro de aludes de nieve seca.",
+  "fecha": "2026-12-20"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

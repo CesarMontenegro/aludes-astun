@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-14",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-13T16:00:00Z",
+ "max": 1,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "NW",
+    "NE"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "few",
+   "estabilidad": "poor",
+   "clase": "slab",
+   "nivel": 1,
+   "desde": "2200",
+   "hasta": null
+  }
+ ],
+ "titular": "Sobre todo en las laderas con placas de viento, ligero descenso del peligro de aludes.",
+ "actividad": "Las acumulaciones de nieve venteada pueden en algunos casos desencadenarse accidentalmente especialmente en laderas umbrías muy inclinadas por encima de los 2200 m aproximadamente. Los lugares peligrosos se encuentran sobre todo en las laderas muy inclinadas orientadas a norte y en las laderas umbrías protegidas del viento. Los aludes son a menudo de tamaño pequeño y en algunos casos fáciles de desencadenar.",
+ "manto": "En cotas altas por encima de los 2200 m hay nieve venteada en todas las orientaciones. La placas de viento en caras norte reposan sobre una costra, y bajo la costra el manto esta frío y facetado. Por debajo de los 2000m en todas las orientaciones el manto esta humidificado hasta base.\nEl manto es continuo en orientaciones norte a partir de los 1500m, con espesores entorno a los 20cm a 1700m, y unos 50-60cm a 2200m, en cotas altas esta muy afectado por el viento. En orientaciones sur el manto es continuo a partir de los 2200m, aunque su distribución es muy variable en función de la pendiente, a mayor pendiente menor continuidad.",
+ "consejo": "Las pequeñas avalanchas pueden tener consecuencias graves en terrenos extremos.\nEvalúa cuidadosamente el peligro de las placas de viento en tu ruta antes de adentrarte en ella.",
+ "tendencia": {
+  "tipo": "steady",
+  "texto": "El peligro de aludes permanecerá invariable.",
+  "fecha": "2026-12-15"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

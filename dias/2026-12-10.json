@@ -1,0 +1,41 @@
+{
+ "fecha": "2026-12-10",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-09T16:00:00Z",
+ "max": 1,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "no_distinct_avalanche_problem",
+   "orientaciones": [
+    "N"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "none",
+   "estabilidad": "fair",
+   "clase": "slab",
+   "nivel": 1,
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "titular": "No son de esperar avalanchas.",
+ "actividad": "Los aludes prácticamente ya no pueden ser desencadenadas. Los lugares peligrosos muy aislados se encuentran en terreno extremadamente inclinado en alta montaña y en los lugares umbríos y protegidos del viento.",
+ "manto": "En general el manto es escaso y delgado, y se encuentra presente a partir de 1400m en umbrías protegidas de la radiación y en zonas llanas. Los espesores  rondan los 20cm a 1500m y 40cm a 2000m. En orientaciones sur el manto es continuo a partir de unos 2000m.\nEn las umbrías hay una costra no portante.  Por debajo de esa costra hay nieve fría y facetada.\nEn las laderas soleadas, el manto es discontinuo con procesos de fusión-rehielo, con nieve húmeda en las horas centrales por la radiación y las temperaturas positivas.",
+ "consejo": "Las condiciones son precarias para el esquí de montaña.\nEl escaso manto y la costra superficial dificulta la circulación.\nEvita terreno rocoso y busca laderas con base herbosa.",
+ "tendencia": {
+  "tipo": "increasing",
+  "texto": "A lo largo de la frontera con Francia, en el transcurso de la jornada se alcanzará probablemente el grado de peligro 2 (limitado).",
+  "fecha": "2026-12-11"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

@@ -1,0 +1,62 @@
+{
+ "fecha": "2026-12-07",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-06T16:00:00Z",
+ "max": 1,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "NE"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "none",
+   "estabilidad": "fair",
+   "clase": "slab",
+   "nivel": 1,
+   "desde": "2800",
+   "hasta": null
+  },
+  {
+   "tipo": "wet_snow",
+   "orientaciones": [
+    "E",
+    "SE",
+    "SW",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "few",
+   "estabilidad": "poor",
+   "clase": "loose",
+   "nivel": 1,
+   "desde": "2200",
+   "hasta": null
+  }
+ ],
+ "titular": "Es poco probable que se produzcan avalanchas.",
+ "actividad": "Con las temperaturas suaves y la alta humedad del aire, en los últimos días se ha formado una costra superficial. Las acumulaciones de nieve venteada más antiguas pueden en algunos casos desencadenarse accidentalmente en laderas umbrías protegidas del viento por encima de los 2800 m aproximadamente, especialmente en los márgenes. Los aludes son de manera aislada de tamaño pequeño y en su mayoría aún pueden ser desencadenados por fuertes sobrecargas.\nPor encima de los 2200 m aproximadamente y en terreno pendiente y escarpado: A consecuencia del aumento de la temperatura diurna y la radiación solar, son posibles de forma aislada purgas de nieve húmeda durante el día, pero en su mayoría pequeñas.",
+ "manto": "El manto es escaso y delgado, y es continuo a partir de 1500-1700 en laderas umbrías. Aquí, la humedad de estos días ha mojado la nieve de superficie incluso en umbrías altas formando costras superficiales más o menos portantes. La nieve seca la encontraremos sólo en las cimas más altas, por encima de los 2700-2800 m.\nLa subida de la iso 0º para las próximas horas hará que la nieve se humedezca fácilmente.\nEn las laderas solanas, la nieve se encuentra en proceso de fusión-rehielo, con nieve húmeda a mediodía. En muchas sectores se muestra discontinua hasta en cotas altas.\nLas condiciones de esquí son difíciles y peligrosas hasta en las zonas con manto continuo debido a la nieve dura y la gran cantidad de obstáculos.",
+ "consejo": "Las condiciones son precarias para el esquí de montaña.\nCon una costra de fusión-rehielo gruesa en superficie, los aludes son poco probables, pero puede dificultar la circulación.\nPrecaución con los obstáculos (tiburones) enterrados y los resbalones.",
+ "tendencia": {
+  "tipo": "steady",
+  "texto": "El manto de nieve es estable en general.",
+  "fecha": "2026-12-08"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

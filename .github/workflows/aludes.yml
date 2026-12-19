@@ -1,0 +1,22 @@
+name: Aludes Aspe-Somport
+# Cada tarde, después del boletín de las 17:00, guarda el boletín y la previsión de Astún.
+on:
+  schedule:
+    - cron: "40 17 * * *"   # 17:40 UTC, 18:40 o 19:40 en Madrid
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  aludes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Guardar boletín y previsión
+        run: python3 actualizar.py
+      - name: Subir
+        run: |
+          git config user.name "aludes-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Boletín $(date -u +%F)" && git push)

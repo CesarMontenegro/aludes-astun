@@ -1,0 +1,54 @@
+{
+ "fecha": "2026-12-12",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-11T16:00:00Z",
+ "max": 2,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": "2000"
+  },
+  {
+   "nivel": 2,
+   "periodo": "all_day",
+   "desde": "2000",
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 2,
+   "frecuencia": "some",
+   "estabilidad": "poor",
+   "clase": "slab",
+   "nivel": 2,
+   "desde": "2000",
+   "hasta": null
+  }
+ ],
+ "titular": "A consecuencia de la nieve reciente y el viento, en algunos sectores aumento del peligro de aludes.",
+ "actividad": "Las nuevas acumulaciones de nieve venteada pueden desencadenarse fácilmente de manera accidental o, aisladamente, de manera natural en todas las orientaciones por encima de los 2000 m aproximadamente. Los lugares peligrosos se encuentran sobre todo en las laderas muy inclinadas orientadas a sur y este y en las laderas umbrías protegidas del viento. Los aludes son de manera aislada de tamaño mediano y muy fáciles de desencadenar.",
+ "manto": "El episodio de nevadas ha dejado entre 10 y 20cm de nieve reciente por encima de los 2200m. El viento muy fuerte en cotas altas ha redistribuido la nieve acumulándose en vaguadas y zonas protegidas a sotavento. Aflorando la nieve vieja en muchos lugares. Por encima de los 2000m la nieve reciente y las placas de viento se depositan sobre una costra no portante, que se ha reblandecido. Por debajo de los 2000m el manto se ha humedecido hasta la base. El contacto de las nuevas placas de viento con la costra es pobre en todas las orientaciones. .\nEl manto es continuo en orientaciones N a partir de los 1400m, con espesores entorno a los 20cm a 1500m, y unos 50-60cm a 2000m. En orientaciones sur el manto es continuo a partir de los 2200m, aunque se observa una gran variabilidad en función de la pendiente, a mayor pendiente menor continuidad.\nDurante las próximas 24h se esperan nuevas precipitaciones débiles que aumentaran los espesores de nieve reciente entorno a los 5cm a partir de los 2200m",
+ "consejo": "Es probable que se formen nuevas placas de viento, observa los cambios en las condiciones de cerca. Las pequeñas avalanchas pueden tener consecuencias graves en terrenos extremos. Evalúa cuidadosamente el peligro de las placas de viento en tu ruta antes de adentrarte en ella.",
+ "tendencia": {
+  "tipo": "steady",
+  "texto": "El peligro de aludes no disminuirá aún.",
+  "fecha": "2026-12-13"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

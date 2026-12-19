@@ -1,0 +1,59 @@
+{
+ "fecha": "2026-12-03",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-03T16:07:49Z",
+ "max": 1,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wet_snow",
+   "orientaciones": [
+    "SE",
+    "SW",
+    "S"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "few",
+   "estabilidad": "poor",
+   "clase": "loose",
+   "nivel": 1,
+   "desde": "2300",
+   "hasta": null
+  },
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NE"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "few",
+   "estabilidad": "fair",
+   "clase": "slab",
+   "nivel": 1,
+   "desde": "2500",
+   "hasta": null
+  }
+ ],
+ "titular": "Atención a la nieve venteada y la nieve húmeda.",
+ "actividad": "En las laderas solanas muy inclinadas, son posibles de manera aislada avalanchas de nieve húmeda de tamaño pequeño por encima de los 2300 m aproximadamente.\nLas acumulaciones de nieve venteada antiguas se sitúan en particular al norte y al este y en altitud. En terreno pendiente y escarpado son posibles avalanchas de nieve seca de tamaño pequeño.\nEstas pueden de manera muy aislada ser desencadenadas sobre todo por una sobrecarga fuerte. Estos lugares peligrosos son raros y resultan fáciles de reconocer. Atención al peligro de ser arrastrados por un alud sobre despeñaderos.",
+ "manto": "El manto es escaso y delgado, y se encuentra presente a partir de 1500-1700\nEn las laderas solanas, se encuentra en proceso de fusión-rehielo, con nieve húmeda a mediodía. En muchas zonas se encuentra discontinuo.\nEn las laderas umbrías, la nieve superficialmente se encuentra encostrada en cotas inferiores a 2300-2500 m, y por encima de esta cota se encuentra seca, mas o menos compactada por el viento. El manto igualmente es delgado, y de momento no muestra inestabilidades destacables.",
+ "consejo": "Si hay espesor de nieve suficiente para esquiar, hay espesor suficiente para que haya aludes.\nEstate atento del peligro de aludes a pesar de la poca nieve. Precaución con los obstáculos (tiburones) enterrados.",
+ "tendencia": {
+  "tipo": "steady",
+  "texto": "El manto de nieve permanece estable en muchos lugares.",
+  "fecha": "2026-12-04"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

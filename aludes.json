@@ -1,0 +1,508 @@
+{
+ "at": "2026-12-19T20:04:15Z",
+ "zona": "Aspe-Somport",
+ "region": "ES-AR-03",
+ "detalle": {
+  "2026-12-18": {
+   "fecha": "2026-12-18",
+   "zona": "Aspe-Somport",
+   "publicado": "2026-12-17T16:00:00Z",
+   "max": 2,
+   "niveles": [
+    {
+     "nivel": 1,
+     "periodo": "all_day",
+     "desde": null,
+     "hasta": "1900"
+    },
+    {
+     "nivel": 2,
+     "periodo": "all_day",
+     "desde": "1900",
+     "hasta": null
+    }
+   ],
+   "problemas": [
+    {
+     "tipo": "wind_slab",
+     "orientaciones": [
+      "N",
+      "E",
+      "NW",
+      "NE",
+      "W"
+     ],
+     "periodo": "all_day",
+     "tamano": 2,
+     "frecuencia": "few",
+     "estabilidad": "poor",
+     "clase": "slab",
+     "nivel": 2,
+     "desde": "1900",
+     "hasta": null
+    }
+   ],
+   "titular": "Con la nieve reciente, en el transcurso de la jornada el número y la extensión de los lugares peligrosos aumentará.",
+   "actividad": "Las nuevas acumulaciones de nieve venteada pueden desencadenarse fácilmente de manera accidental o, aisladamente, de manera natural. Estas se depositarán encima de capas desfavorables sobre todo en laderas umbrías inclinadas por encima de los 2200 m aproximadamente. Los lugares peligrosos se encuentran en particular en canales y cubetas. Los aludes son de manera aislada de tamaño mediano.",
+   "manto": "El viento del SE está formando placas blandas y en general pequeñas en amplios sectores W y N y serán especialmente peligrosas donde existía un manto previo más o menos continuo. Esto lo encontramos en laderas lisas, umbrías, altas y no muy erosionadas por el viento del norte de los días previos.\nEl manto viejo es continuo en orientaciones norte a partir de los 1700m, pero muy afectado por el viento con zonas de acumulación y zonas de erosión, con espesores entorno a los 20cm a 2000m, y unos 30-60cm a 2500m, localmente más. En orientaciones sur el manto es continuo a partir de los 2200m, aunque su distribución es muy variable en función de la pendiente. A la hora de emitir este boletín, tenemos  unos 10 cm de nieve reciente a 2000 m.",
+   "consejo": "Precaución con los obstáculos (tiburones) enterrados, el manto sigue siendo delgado.\nCircula con precaución en laderas a sotavento y con posible carga cruzada en terreno alpino.\nEvita canales y vaguadas con acumulaciones de nieve venteada sobre terreno trampa.",
+   "tendencia": {
+    "tipo": "increasing",
+    "texto": "El número y la dimensión de los lugares peligrosos aumentarán en el transcurso de la jornada.",
+    "fecha": "2026-12-19"
+   },
+   "tiempo": null,
+   "tiempo_de": null
+  },
+  "2026-12-19": {
+   "fecha": "2026-12-19",
+   "zona": "Aspe-Somport",
+   "publicado": "2026-12-18T16:04:49Z",
+   "max": 3,
+   "niveles": [
+    {
+     "nivel": 1,
+     "periodo": "earlier",
+     "desde": null,
+     "hasta": "2100"
+    },
+    {
+     "nivel": 2,
+     "periodo": "earlier",
+     "desde": "2100",
+     "hasta": null
+    },
+    {
+     "nivel": 2,
+     "periodo": "later",
+     "desde": null,
+     "hasta": "2100"
+    },
+    {
+     "nivel": 3,
+     "periodo": "later",
+     "desde": "2100",
+     "hasta": null
+    }
+   ],
+   "problemas": [
+    {
+     "tipo": "new_snow",
+     "orientaciones": [
+      "N",
+      "E",
+      "NW",
+      "SE",
+      "SW",
+      "NE",
+      "S",
+      "W"
+     ],
+     "periodo": "earlier",
+     "tamano": 2,
+     "frecuencia": "few",
+     "estabilidad": "very_poor",
+     "clase": "slab",
+     "nivel": 2,
+     "desde": "2100",
+     "hasta": null
+    },
+    {
+     "tipo": "wet_snow",
+     "orientaciones": [
+      "N",
+      "E",
+      "NW",
+      "SE",
+      "SW",
+      "NE",
+      "S",
+      "W"
+     ],
+     "periodo": "earlier",
+     "tamano": 1,
+     "frecuencia": "few",
+     "estabilidad": "very_poor",
+     "clase": "loose",
+     "nivel": 1,
+     "desde": null,
+     "hasta": "2100"
+    },
+    {
+     "tipo": "new_snow",
+     "orientaciones": [
+      "N",
+      "E",
+      "NW",
+      "SE",
+      "SW",
+      "NE",
+      "S",
+      "W"
+     ],
+     "periodo": "later",
+     "tamano": 2,
+     "frecuencia": "some",
+     "estabilidad": "very_poor",
+     "clase": "slab",
+     "nivel": 3,
+     "desde": "2100",
+     "hasta": null
+    },
+    {
+     "tipo": "wet_snow",
+     "orientaciones": [
+      "N",
+      "E",
+      "NW",
+      "SE",
+      "SW",
+      "NE",
+      "S",
+      "W"
+     ],
+     "periodo": "later",
+     "tamano": 1,
+     "frecuencia": "few",
+     "estabilidad": "very_poor",
+     "clase": "loose",
+     "nivel": 1,
+     "desde": null,
+     "hasta": "2100"
+    }
+   ],
+   "titular": "Con la intensificación de la precipitación, el peligro de aludes de nieve seca y de nieve húmeda aumentará progresivamente.",
+   "actividad": "Con la intensificación de la precipitación, son probables cada vez más numerosas avalanchas de nieve seca y húmeda de tamaño pequeño y mediano. En particular al norte y al este, los lugares peligrosos son más frecuentes y el peligro es mayor. En estos sectores, en zonas de salida a cota alta los aludes de nieve seca pueden alcanzar un tamaño mediano. Por debajo de los 2100 m aproximadamente son posibles avalanchas de nieve húmeda de tamaño pequeño. Los lugares peligrosos y la probabilidad de desencadenamiento aumentarán a partir de mediodía.",
+   "manto": "Por encima de los 2000, sobre el manto viejo de estructura muy variable se acumulan a esta hora unos  30 cm de nieve reciente. Esta nieve reciente está formando estructuras de placa y localmente, especialmente en terrenos  umbríos de base lisa, tiene mala cohesión con  la nieve antigua.\nEsta nieve antigua es muy variable, en general está formadas por diferentes costras y acumulaciones de nieve venteada. Bajo las costras, que pueden ser muy delgadas, el manto está facetado.\nEn laderas solanas, el manto previo era discontinuo hasta cotas altas.",
+   "consejo": "Las condiciones son desfavorables para las actividades de montaña. Limita la elección  de terreno si estás viendo más de 30 cm de nieve nueva.\nCon visibilidad limitada, el peligro de aludes es difícil de reconocer.",
+   "tendencia": {
+    "tipo": "increasing",
+    "texto": "Con la intensificación de las nevadas, claro aumento del peligro de aludes de nieve seca.",
+    "fecha": "2026-12-20"
+   },
+   "tiempo": null,
+   "tiempo_de": null
+  },
+  "2026-12-20": {
+   "fecha": "2026-12-20",
+   "zona": "Aspe-Somport",
+   "publicado": "2026-12-19T16:00:00Z",
+   "max": 4,
+   "niveles": [
+    {
+     "nivel": 4,
+     "periodo": "all_day",
+     "desde": null,
+     "hasta": null
+    }
+   ],
+   "problemas": [
+    {
+     "tipo": "new_snow",
+     "orientaciones": [
+      "N",
+      "E",
+      "NW",
+      "SE",
+      "SW",
+      "NE",
+      "S",
+      "W"
+     ],
+     "periodo": "all_day",
+     "tamano": 3,
+     "frecuencia": "many",
+     "estabilidad": "very_poor",
+     "clase": "slab",
+     "nivel": 4,
+     "desde": null,
+     "hasta": null
+    }
+   ],
+   "titular": "La gran cantidad de nieve reciente y la nieve venteada pueden desencadenarse de manera natural.",
+   "actividad": "La nieve reciente representa la principal fuente de peligro. Esta nieve puede fácilmente desencadenarse de manera natural o accidental en todas las orientaciones y en todas las cotas. Con la intensificación de la nevada, especialmente por encima de los 2000 m aproximadamente son probables numerosas avalanchas de placa de tamaño mediano y, locamente, grande.\nLas condiciones para los deportes de invierno fuera de las pistas abiertas son críticas. Los aludes pueden alcanzar els fondo de valle y afectar en algunos puntos las vías de comunicación expuestas.",
+   "manto": "Por encima de los 2300, sobre el manto viejo de estructura muy variable, se acumulan a esta hora unos  40 cm de nieve reciente de los últimos días. Por debajo de 2100 la precipitación ha sido de agua las últimas 24 h y el manto se ha humedecido y reducido.\nEl viento del S y W ha redistribuido esta nieve reciente y ha formado nuevas placas de viento.\nEn laderas solanas, el manto previo era discontinuo hasta cotas altas.\nSobre este manto previo se espera que se acumule la gran cantidad de nieve prevista para las próximas horas.",
+   "consejo": "Evita todo terreno de aludes durante periodos de nevada intensa.\nEvita exponerte a terreno con peligro de aludes desde laderas superiores. Se esperan aludes naturales.",
+   "tendencia": {
+    "tipo": "increasing",
+    "texto": "A consecuencia de la nieve reciente y el viento fuerte, adicional aumento del peligro de aludes de nieve seca.",
+    "fecha": "2026-12-21"
+   },
+   "tiempo": {
+    "tmax": -1,
+    "tmin": -3,
+    "cielo": "Cubierto, nevadas",
+    "nieve": 53.0,
+    "lluvia": 0,
+    "viento": 19.0,
+    "rachas": 29.0,
+    "prob": 100.0,
+    "franjas": [
+     {
+      "hora": "08:00",
+      "cielo": "Cubierto, nevadas",
+      "t": -3,
+      "nieve": 11.0,
+      "viento": 7.0,
+      "rachas": 10.0
+     },
+     {
+      "hora": "14:00",
+      "cielo": "Cubierto, nevadas",
+      "t": -1,
+      "nieve": 27.0,
+      "viento": 16.0,
+      "rachas": 24.0
+     },
+     {
+      "hora": "20:00",
+      "cielo": "Cubierto, nevadas",
+      "t": -2,
+      "nieve": 15.0,
+      "viento": 19.0,
+      "rachas": 29.0
+     }
+    ]
+   },
+   "tiempo_de": "2026-12-19"
+  }
+ },
+ "futuro": [
+  {
+   "fecha": "2026-12-21",
+   "tiempo": {
+    "tmax": 0,
+    "tmin": -4,
+    "cielo": "Cubierto, nevadas",
+    "nieve": 16.0,
+    "viento": 19.0,
+    "rachas": 28.0,
+    "prob": 90.0
+   }
+  },
+  {
+   "fecha": "2026-12-22",
+   "tiempo": {
+    "tmax": 0,
+    "tmin": -5,
+    "cielo": "Cubierto, nevadas",
+    "nieve": 33.0,
+    "viento": 24.0,
+    "rachas": 36.0,
+    "prob": 100.0
+   }
+  },
+  {
+   "fecha": "2026-12-23",
+   "tiempo": {
+    "tmax": -2,
+    "tmin": -6,
+    "cielo": "Intervalos nubosos",
+    "nieve": 0,
+    "viento": 24.0,
+    "rachas": 36.0,
+    "prob": 20.0
+   }
+  },
+  {
+   "fecha": "2026-12-24",
+   "tiempo": {
+    "tmax": 4,
+    "tmin": -5,
+    "cielo": "Intervalos nubosos",
+    "nieve": 0,
+    "viento": 10.0,
+    "rachas": 15.0,
+    "prob": 20.0
+   }
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-20",
+   "max": 4,
+   "niveles": [
+    4
+   ],
+   "nieve": 53.0,
+   "tmax": -1,
+   "tmin": -3
+  },
+  {
+   "fecha": "2026-12-19",
+   "max": 3,
+   "niveles": [
+    1,
+    2,
+    3
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-18",
+   "max": 2,
+   "niveles": [
+    1,
+    2
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-17",
+   "max": 2,
+   "niveles": [
+    1,
+    2
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-16",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-15",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-14",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-13",
+   "max": 2,
+   "niveles": [
+    1,
+    2
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-12",
+   "max": 2,
+   "niveles": [
+    1,
+    2
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-11",
+   "max": 2,
+   "niveles": [
+    2
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-10",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-09",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-08",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-07",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-06",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-05",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-04",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  },
+  {
+   "fecha": "2026-12-03",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": null,
+   "tmax": null,
+   "tmin": null
+  }
+ ]
+}

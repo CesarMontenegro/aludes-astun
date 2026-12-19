@@ -1,0 +1,45 @@
+{
+ "fecha": "2026-12-08",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-07T16:00:00Z",
+ "max": 1,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "no_distinct_avalanche_problem",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "NE",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "none",
+   "estabilidad": "fair",
+   "clase": "slab",
+   "nivel": 1,
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "titular": "No son de esperar avalanchas.",
+ "actividad": "Los aludes prácticamente ya no pueden ser desencadenadas. Los lugares peligrosos muy aislados se encuentran especialmente en terreno extremadamente inclinado en altitud y en los lugares umbríos y protegidos del viento.\nAdemás del peligro de ser enterrado por un alud, se debe tener en cuenta el peligro de ser arrastrado hacia una trampa del terreno. Debido a la costra dura hay el peligro de resbalar y caer en muchos puntos.",
+ "manto": "En general el manto es escaso y delgado, y se encuentra presente a partir de 1300-1400m en umbrías protegidas de la radiación y en zonas llanas. A raíz de la humedad de estos días y las bajas temperaturas, se ha formado una costra superficial en todas las cotas y orientaciones.\nEn las laderas umbrías por encima de los 1500-1700m donde haya nieve, la costra superficial reposa sobre una capa de nieve facetada. Esta costra puede ser no portante y dificultar las condiciones para el esquí.\nEn las laderas soleadas, el manto es discontinuo con procesos de fusión-rehielo, con nieve húmeda en las horas centrales por la radiación y las temperaturas positivas.\nEn los pocos lugares esquiables las condiciones son precarias, incluso peligrosas con la nieve dura y la gran cantidad de obstáculos en superficie.",
+ "consejo": "Las condiciones son precarias para el esquí de montaña.\nLa costra superficial ayudará a la estabilidad del manto, pero puede dificultar la circulación.",
+ "tendencia": {
+  "tipo": "steady",
+  "texto": "El manto de nieve permanece favorable en general.",
+  "fecha": "2026-12-09"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

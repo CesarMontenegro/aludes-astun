@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-11",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-10T16:00:00Z",
+ "max": 2,
+ "niveles": [
+  {
+   "nivel": 2,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 2,
+   "frecuencia": "some",
+   "estabilidad": "poor",
+   "clase": "slab",
+   "nivel": 2,
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "titular": "A consecuencia de la nieve reciente y el viento, rápido aumento del peligro de aludes.",
+ "actividad": "Las nuevas acumulaciones de nieve venteada pueden desencadenarse fácilmente de manera accidental o, aisladamente, de manera natural en todas las orientaciones. Los lugares peligrosos se encuentran sobre todo en las laderas muy inclinadas orientadas a sur y este y en las laderas umbrías protegidas del viento. Los aludes son de manera aislada de tamaño mediano y muy fáciles de desencadenar.",
+ "manto": "La nieve que se espera para las próximas horas (hasta 30 cm) se depositará sobre un manto escaso y delgado, presente a partir de 1400m en umbrías y en zonas llanas. Los espesores actuales  rondan los 20cm a 1500m y 40-50 cm a 2000m. En orientaciones sur el manto es continuo a partir de unos 2000m.\nLa nieve nueva, y las placas de viento que se formen, se depositarán sobre un manto encostrado en todas las orientaciones. En umbrías, pese a que las placas seran más puntuales y pequeñas, estan pueden ser más frágiles por la presencia localizada de escarcha de superficie en la nieve vieja.",
+ "consejo": "Es probable que se formen nuevas placas de viento, observa con atención los cambios en la condiciones.\nAludes pequeños pueden tener consecuencias graves en terrenos extremos. Evalúa cuidadosamente el peligro de placas de viento en tu línea antes entrar en ella.\nLa baja visibilidad no permitirá seleccionar apropiadamente el terreno por el que se circula.",
+ "tendencia": {
+  "tipo": "steady",
+  "texto": "El peligro de aludes no disminuirá aún.",
+  "fecha": "2026-12-12"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}
