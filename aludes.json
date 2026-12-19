@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T20:04:15Z",
+ "at": "2026-12-19T20:14:22Z",
  "zona": "Aspe-Somport",
  "region": "ES-AR-03",
  "detalle": {
@@ -267,56 +267,7 @@
    "tiempo_de": "2026-12-19"
   }
  },
- "futuro": [
-  {
-   "fecha": "2026-12-21",
-   "tiempo": {
-    "tmax": 0,
-    "tmin": -4,
-    "cielo": "Cubierto, nevadas",
-    "nieve": 16.0,
-    "viento": 19.0,
-    "rachas": 28.0,
-    "prob": 90.0
-   }
-  },
-  {
-   "fecha": "2026-12-22",
-   "tiempo": {
-    "tmax": 0,
-    "tmin": -5,
-    "cielo": "Cubierto, nevadas",
-    "nieve": 33.0,
-    "viento": 24.0,
-    "rachas": 36.0,
-    "prob": 100.0
-   }
-  },
-  {
-   "fecha": "2026-12-23",
-   "tiempo": {
-    "tmax": -2,
-    "tmin": -6,
-    "cielo": "Intervalos nubosos",
-    "nieve": 0,
-    "viento": 24.0,
-    "rachas": 36.0,
-    "prob": 20.0
-   }
-  },
-  {
-   "fecha": "2026-12-24",
-   "tiempo": {
-    "tmax": 4,
-    "tmin": -5,
-    "cielo": "Intervalos nubosos",
-    "nieve": 0,
-    "viento": 10.0,
-    "rachas": 15.0,
-    "prob": 20.0
-   }
-  }
- ],
+ "futuro": [],
  "historial": [
   {
    "fecha": "2026-12-20",
