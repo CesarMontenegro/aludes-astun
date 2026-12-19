@@ -124,6 +124,15 @@
   "texto": "Con la intensificación de las nevadas, claro aumento del peligro de aludes de nieve seca.",
   "fecha": "2026-12-20"
  },
- "tiempo": null,
- "tiempo_de": null
+ "tiempo": {
+  "tmax": 4,
+  "tmin": -2,
+  "cielo": "Nevadas",
+  "nieve": 2.2,
+  "viento": 24,
+  "rachas": 68,
+  "prob": 100,
+  "fuente": "Open-Meteo"
+ },
+ "tiempo_de": "2026-12-19"
 }

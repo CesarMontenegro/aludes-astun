@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T20:14:22Z",
+ "at": "2026-12-19T20:27:21Z",
  "zona": "Aspe-Somport",
  "region": "ES-AR-03",
  "detalle": {
@@ -180,8 +180,17 @@
     "texto": "Con la intensificación de las nevadas, claro aumento del peligro de aludes de nieve seca.",
     "fecha": "2026-12-20"
    },
-   "tiempo": null,
-   "tiempo_de": null
+   "tiempo": {
+    "tmax": 4,
+    "tmin": -2,
+    "cielo": "Nevadas",
+    "nieve": 2.2,
+    "viento": 24,
+    "rachas": 68,
+    "prob": 100,
+    "fuente": "Open-Meteo"
+   },
+   "tiempo_de": "2026-12-19"
   },
   "2026-12-20": {
    "fecha": "2026-12-20",
@@ -267,7 +276,56 @@
    "tiempo_de": "2026-12-19"
   }
  },
- "futuro": [],
+ "futuro": [
+  {
+   "fecha": "2026-12-21",
+   "tiempo": {
+    "tmax": 2,
+    "tmin": -2,
+    "cielo": "Nevadas",
+    "nieve": 10.5,
+    "viento": 29,
+    "rachas": 85,
+    "prob": 100
+   }
+  },
+  {
+   "fecha": "2026-12-22",
+   "tiempo": {
+    "tmax": 2,
+    "tmin": -4,
+    "cielo": "Nevadas",
+    "nieve": 35.2,
+    "viento": 28,
+    "rachas": 76,
+    "prob": 100
+   }
+  },
+  {
+   "fecha": "2026-12-23",
+   "tiempo": {
+    "tmax": 3,
+    "tmin": -5,
+    "cielo": "Nevadas",
+    "nieve": 1.1,
+    "viento": 27,
+    "rachas": 77,
+    "prob": 39
+   }
+  },
+  {
+   "fecha": "2026-12-24",
+   "tiempo": {
+    "tmax": 7,
+    "tmin": -6,
+    "cielo": "Cubierto",
+    "nieve": 0.0,
+    "viento": 7,
+    "rachas": 48,
+    "prob": 5
+   }
+  }
+ ],
  "historial": [
   {
    "fecha": "2026-12-20",
@@ -287,9 +345,9 @@
     2,
     3
    ],
-   "nieve": null,
-   "tmax": null,
-   "tmin": null
+   "nieve": 2.2,
+   "tmax": 4,
+   "tmin": -2
   },
   {
    "fecha": "2026-12-18",
