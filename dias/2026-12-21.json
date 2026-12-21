@@ -1,0 +1,75 @@
+{
+ "fecha": "2026-12-21",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-20T16:00:00Z",
+ "max": 4,
+ "niveles": [
+  {
+   "nivel": 3,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": "2300"
+  },
+  {
+   "nivel": 4,
+   "periodo": "all_day",
+   "desde": "2300",
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 3,
+   "frecuencia": "many",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 4,
+   "desde": "2300",
+   "hasta": null
+  },
+  {
+   "tipo": "new_snow",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 2,
+   "frecuencia": "many",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 3,
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "titular": "Nieve reciente y nieve venteada en todas las orientaciones.",
+ "actividad": "La gran cantidad de nieve reciente y la nieve venteada pueden desencadenarse fácilmente de manera natural o accidental en todas las orientaciones y en todas las cotas. Por encima de los 2300 m aproximadamente, los lugares peligrosos son generalizados y el peligro es Fuerte 4. Los aludes aquí son a menudo de tamaño grande y muy fáciles de desencadenar.\nLas condiciones para los deportes de invierno fuera de las pistas abiertas son críticas. Los aludes pueden alcanzar els fondo de valle y afectar en algunos puntos las vías de comunicación expuestas.",
+ "manto": "Por encima de los 2300, sobre el manto viejo de estructura muy variable, se acumulan a esta hora unos  70 cm de nieve reciente de los últimos días, que pueden llegar a superar los 100 cm ya esta medianoche. A cotas inferiores parte de la precipitación ha sido líquida y los espesores acumulados son menores.\nEl viento del S y W de ayer, y del NW a partir de esta mañana, ha redistribuido esta nieve reciente y ha formado nuevas placas de viento en todas las orientaciones, especialmente a cotas altas.\nExisten capas débiles enterradas en la nieve nueva que facilitan el desencadenamiento de las placas de nieve reciente y de viento.",
+ "consejo": "Evita pendientes inclinadas y  terreno abierto durante la nevada. La reducida visibilidad hace difícil detectar las zonas peligrosas.\nEvita exponerte a terreno con peligro de aludes desde laderas superiores. Se esperan aludes naturales.",
+ "tendencia": {
+  "tipo": "increasing",
+  "texto": "A consecuencia de la nieve reciente y el viento fuerte, adicional aumento del peligro de aludes.",
+  "fecha": "2026-12-22"
+ },
+ "tiempo": null,
+ "tiempo_de": null
+}

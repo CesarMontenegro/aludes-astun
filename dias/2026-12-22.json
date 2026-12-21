@@ -1,0 +1,84 @@
+{
+ "fecha": "2026-12-22",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-21T19:08:10Z",
+ "max": 4,
+ "niveles": [
+  {
+   "nivel": 3,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": "2200"
+  },
+  {
+   "nivel": 4,
+   "periodo": "all_day",
+   "desde": "2200",
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 3,
+   "frecuencia": "many",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 4,
+   "desde": "2200",
+   "hasta": null
+  },
+  {
+   "tipo": "new_snow",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 2,
+   "frecuencia": "some",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 3,
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "titular": "Con la nieve reciente y el viento se mantiene peligro fuerte (4) de aludes.",
+ "actividad": "La gran cantidad de nieve reciente y la nieve venteada pueden desencadenarse fácilmente de manera natural o accidental en todas las orientaciones y en todas las cotas. En el transcurso de la jornada las placas de viento, ya grandes, aumentarán de tamaño especialmente en canales y cubetas y detrás de los cambios abruptos de pendiente. Por encima de los 2200 m aproximadamente, los lugares peligrosos son generalizados y el peligro es Fuerte 4. Los aludes aquí son a veces de tamaño grande y muy fáciles de desencadenar.",
+ "manto": "Las precipitaciones de los último 4 días han un acumulado un equivalente líquido de más de 150 mm. Esto se transforma en espesores muy variables: la nieve se ha densificado, el viento de dirección variable la ha redistribuido y en montaña los espesores van de 30 a 150 cm.\nExisten capas débiles enterradas en la nieve nueva que pueden facilitarel desencadenamiento de las placas de nieve reciente y de viento.",
+ "consejo": "Evita pendientes inclinadas y  terreno abierto durante la nevada. La reducida visibilidad hace difícil detectar las zonas peligrosas.\nEvita exponerte a terreno con peligro de aludes desde laderas superiores. Se esperan aludes naturales.",
+ "tendencia": {
+  "tipo": "decreasing",
+  "texto": "Con la atenuación de las precipitaciones, progresivo descenso del peligro de aludes.",
+  "fecha": "2026-12-23"
+ },
+ "tiempo": {
+  "tmax": 1,
+  "tmin": -4,
+  "cielo": "Nevadas",
+  "nieve": 20.5,
+  "viento": 30,
+  "rachas": 91,
+  "prob": 100,
+  "fuente": "Open-Meteo"
+ },
+ "tiempo_de": "2026-12-22"
+}
