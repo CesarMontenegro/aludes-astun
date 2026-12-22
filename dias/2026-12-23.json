@@ -1,0 +1,78 @@
+{
+ "fecha": "2026-12-23",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-22T16:00:00Z",
+ "max": 3,
+ "niveles": [
+  {
+   "nivel": 3,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 3,
+   "frecuencia": "some",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 3,
+   "desde": "1800",
+   "hasta": null
+  },
+  {
+   "tipo": "new_snow",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 2,
+   "frecuencia": "some",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 3,
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "titular": "Con la nieve reciente y el viento muy fuerte, en general, peligro notable (3) de aludes.",
+ "actividad": "La gran cantidad de nieve reciente y la nieve venteada pueden desencadenarse fácilmente de manera natural o accidental en todas las orientaciones y en todas las cotas. Durante la madrugada las placas de viento aumentarán de tamaño sobre todo cerca de los cordales, en canales y cubetas. Por encima de los 1800 m aproximadamente, los lugares peligrosos estan presentes en todas las orientaciones y el peligro es Notable 3. Los aludes aquí son a veces de tamaño grande y muy fáciles de desencadenar.",
+ "manto": "Los espesores siguen aumentando, en las últimas 24h se han registrado entorno a 40/50 cm de nieve reciente a 1800m. Los espesores se sitúan alrededor de los 100/150cm a 1800m, la cota esquiable ronda los 1200m con espesores de unos 30 cm. Esta última nevada es más fría y seca que las nevadas anteriores. Debido al viento muy fuerte (100km/h) que se espera esta madrugada la nieve reciente será fuertemente redistribuida y encontraremos nieve venteada en todas las orientaciones, con cambios bruscos de manto fino a manto grueso. En el interior del manto encontramos capas débiles formadas durante la nevada asociadas a periodos de vientos más flojos.",
+ "consejo": "Evita pendientes inclinadas y  terreno abierto.\nPresta especial atención en los cambios de manto fino a manto grueso.\nEvita exponerte a terreno con peligro de aludes desde laderas superiores. Se esperan aludes naturales.",
+ "tendencia": {
+  "tipo": "decreasing",
+  "texto": "Con el fin de las precipitaciones, ligero descenso del peligro de aludes.",
+  "fecha": "2026-12-24"
+ },
+ "tiempo": {
+  "tmax": 0,
+  "tmin": -5,
+  "cielo": "Cubierto",
+  "nieve": 0.1,
+  "viento": 21,
+  "rachas": 52,
+  "prob": 28,
+  "fuente": "Open-Meteo"
+ },
+ "tiempo_de": "2026-12-22"
+}
