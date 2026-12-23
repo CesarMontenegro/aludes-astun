@@ -1,83 +1,8 @@
 {
- "at": "2026-12-22T22:24:18Z",
+ "at": "2026-12-23T22:08:19Z",
  "zona": "Aspe-Somport",
  "region": "ES-AR-03",
  "detalle": {
-  "2026-12-21": {
-   "fecha": "2026-12-21",
-   "zona": "Aspe-Somport",
-   "publicado": "2026-12-20T16:00:00Z",
-   "max": 4,
-   "niveles": [
-    {
-     "nivel": 3,
-     "periodo": "all_day",
-     "desde": null,
-     "hasta": "2300"
-    },
-    {
-     "nivel": 4,
-     "periodo": "all_day",
-     "desde": "2300",
-     "hasta": null
-    }
-   ],
-   "problemas": [
-    {
-     "tipo": "wind_slab",
-     "orientaciones": [
-      "N",
-      "E",
-      "NW",
-      "SE",
-      "SW",
-      "NE",
-      "S",
-      "W"
-     ],
-     "periodo": "all_day",
-     "tamano": 3,
-     "frecuencia": "many",
-     "estabilidad": "very_poor",
-     "clase": "slab",
-     "nivel": 4,
-     "desde": "2300",
-     "hasta": null
-    },
-    {
-     "tipo": "new_snow",
-     "orientaciones": [
-      "N",
-      "E",
-      "NW",
-      "SE",
-      "SW",
-      "NE",
-      "S",
-      "W"
-     ],
-     "periodo": "all_day",
-     "tamano": 2,
-     "frecuencia": "many",
-     "estabilidad": "very_poor",
-     "clase": "slab",
-     "nivel": 3,
-     "desde": null,
-     "hasta": null
-    }
-   ],
-   "titular": "Nieve reciente y nieve venteada en todas las orientaciones.",
-   "actividad": "La gran cantidad de nieve reciente y la nieve venteada pueden desencadenarse fácilmente de manera natural o accidental en todas las orientaciones y en todas las cotas. Por encima de los 2300 m aproximadamente, los lugares peligrosos son generalizados y el peligro es Fuerte 4. Los aludes aquí son a menudo de tamaño grande y muy fáciles de desencadenar.\nLas condiciones para los deportes de invierno fuera de las pistas abiertas son críticas. Los aludes pueden alcanzar els fondo de valle y afectar en algunos puntos las vías de comunicación expuestas.",
-   "manto": "Por encima de los 2300, sobre el manto viejo de estructura muy variable, se acumulan a esta hora unos  70 cm de nieve reciente de los últimos días, que pueden llegar a superar los 100 cm ya esta medianoche. A cotas inferiores parte de la precipitación ha sido líquida y los espesores acumulados son menores.\nEl viento del S y W de ayer, y del NW a partir de esta mañana, ha redistribuido esta nieve reciente y ha formado nuevas placas de viento en todas las orientaciones, especialmente a cotas altas.\nExisten capas débiles enterradas en la nieve nueva que facilitan el desencadenamiento de las placas de nieve reciente y de viento.",
-   "consejo": "Evita pendientes inclinadas y  terreno abierto durante la nevada. La reducida visibilidad hace difícil detectar las zonas peligrosas.\nEvita exponerte a terreno con peligro de aludes desde laderas superiores. Se esperan aludes naturales.",
-   "tendencia": {
-    "tipo": "increasing",
-    "texto": "A consecuencia de la nieve reciente y el viento fuerte, adicional aumento del peligro de aludes.",
-    "fecha": "2026-12-22"
-   },
-   "tiempo": null,
-   "tiempo_de": null
-  },
   "2026-12-22": {
    "fecha": "2026-12-22",
    "zona": "Aspe-Somport",
@@ -239,30 +164,92 @@
     "fuente": "Open-Meteo"
    },
    "tiempo_de": "2026-12-22"
+  },
+  "2026-12-24": {
+   "fecha": "2026-12-24",
+   "zona": "Aspe-Somport",
+   "publicado": "2026-12-23T16:00:00Z",
+   "max": 3,
+   "niveles": [
+    {
+     "nivel": 3,
+     "periodo": "all_day",
+     "desde": null,
+     "hasta": null
+    }
+   ],
+   "problemas": [
+    {
+     "tipo": "wet_snow",
+     "orientaciones": [
+      "SE",
+      "SW",
+      "S",
+      "W"
+     ],
+     "periodo": "all_day",
+     "tamano": 3,
+     "frecuencia": "some",
+     "estabilidad": "very_poor",
+     "clase": "slab",
+     "nivel": 3,
+     "desde": null,
+     "hasta": null
+    },
+    {
+     "tipo": "wind_slab",
+     "orientaciones": [
+      "N",
+      "E",
+      "NW",
+      "SE",
+      "SW",
+      "NE",
+      "S",
+      "W"
+     ],
+     "periodo": "all_day",
+     "tamano": 3,
+     "frecuencia": "some",
+     "estabilidad": "very_poor",
+     "clase": "slab",
+     "nivel": 3,
+     "desde": "2000",
+     "hasta": null
+    }
+   ],
+   "titular": "Con el aumento de la temperatura, la probabilidad de desencadenamiento de aludes de nieve húmeda aumentará.",
+   "actividad": "Con el aumento de la temperatura diurna y la radiación solar, en el transcurso de la jornada el peligro de aludes de nieve húmeda aumentará claramente al grado 3 (notable). En particular en las laderas solanas inclinadas, son probables avalanchas de placa húmeda de tamaño mediano y, locamente, grande en todas las cotas. Las acumulaciones de nieve venteada deben evaluarse con cautela en todas las orientaciones por encima de los 2000 m aproximadamente. Las placas de viento pueden ser desencadenadas al paso de un montañero y alcanzar un tamaño grande.",
+   "manto": "La nieve reciente de los últimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima de los 2000m, formándose placas de viento en todas las orientaciones. En cotas bajas y fondos de valle el viento apenas ha afectado a la nieve reciente depositada de las últimas nevadas.\nEl manto de nieve es continuo desde los 1000m, encontramos espesores de 70-90cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos, aunque el espesor medio ronda los 100cm. No se aprecian diferencias de espesores entre umbrías y solanas.\nPara mañana con la subida de temperaturas se espera que se produzca una importante humidificación en el manto en todas las alturas y especialmente en orientaciones sures y oestes",
+   "consejo": "Esperamos un aumento en la actividad de avalanchas húmedas. Las temperaturas cálidas favorecerán el desencadenamiento de placas.\nEvita pendientes inclinadas y  terreno abierto.\nPresta especial atención en los cambios de manto fino a manto grueso.\nEvita exponerte a terreno con peligro de aludes desde laderas superiores. Se esperan aludes naturales.",
+   "tendencia": {
+    "tipo": "decreasing",
+    "texto": "A consecuencia del aumento de la temperatura diurna, progresivo descenso del peligro de aludes.",
+    "fecha": "2026-12-25"
+   },
+   "tiempo": {
+    "tmax": 6,
+    "tmin": -3,
+    "cielo": "Cubierto",
+    "nieve": 0.0,
+    "viento": 12,
+    "rachas": 32,
+    "prob": 0,
+    "fuente": "Open-Meteo"
+   },
+   "tiempo_de": "2026-12-23"
   }
  },
  "futuro": [
   {
-   "fecha": "2026-12-24",
-   "tiempo": {
-    "tmax": 6,
-    "tmin": -6,
-    "cielo": "Cubierto",
-    "nieve": 0.0,
-    "viento": 12,
-    "rachas": 28,
-    "prob": 0
-   }
-  },
-  {
    "fecha": "2026-12-25",
    "tiempo": {
-    "tmax": 6,
-    "tmin": -6,
+    "tmax": 8,
+    "tmin": -1,
     "cielo": "Cubierto",
     "nieve": 0.0,
-    "viento": 5,
-    "rachas": 17,
+    "viento": 9,
+    "rachas": 20,
     "prob": 0
    }
   },
@@ -270,28 +257,50 @@
    "fecha": "2026-12-26",
    "tiempo": {
     "tmax": 7,
-    "tmin": -2,
+    "tmin": -6,
     "cielo": "Cubierto",
     "nieve": 0.0,
-    "viento": 13,
-    "rachas": 42,
+    "viento": 7,
+    "rachas": 17,
     "prob": 0
    }
   },
   {
    "fecha": "2026-12-27",
    "tiempo": {
-    "tmax": 2,
+    "tmax": 3,
     "tmin": -7,
-    "cielo": "Llovizna",
-    "nieve": 0.0,
-    "viento": 24,
-    "rachas": 71,
-    "prob": 36
+    "cielo": "Nevadas",
+    "nieve": 0.1,
+    "viento": 17,
+    "rachas": 60,
+    "prob": 35
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "tiempo": {
+    "tmax": 6,
+    "tmin": -6,
+    "cielo": "Nevadas",
+    "nieve": 0.1,
+    "viento": 7,
+    "rachas": 39,
+    "prob": 34
    }
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-24",
+   "max": 3,
+   "niveles": [
+    3
+   ],
+   "nieve": 0.0,
+   "tmax": 6,
+   "tmin": -3
+  },
   {
    "fecha": "2026-12-23",
    "max": 3,

@@ -1,0 +1,74 @@
+{
+ "fecha": "2026-12-24",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-23T16:00:00Z",
+ "max": 3,
+ "niveles": [
+  {
+   "nivel": 3,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wet_snow",
+   "orientaciones": [
+    "SE",
+    "SW",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 3,
+   "frecuencia": "some",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 3,
+   "desde": null,
+   "hasta": null
+  },
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 3,
+   "frecuencia": "some",
+   "estabilidad": "very_poor",
+   "clase": "slab",
+   "nivel": 3,
+   "desde": "2000",
+   "hasta": null
+  }
+ ],
+ "titular": "Con el aumento de la temperatura, la probabilidad de desencadenamiento de aludes de nieve húmeda aumentará.",
+ "actividad": "Con el aumento de la temperatura diurna y la radiación solar, en el transcurso de la jornada el peligro de aludes de nieve húmeda aumentará claramente al grado 3 (notable). En particular en las laderas solanas inclinadas, son probables avalanchas de placa húmeda de tamaño mediano y, locamente, grande en todas las cotas. Las acumulaciones de nieve venteada deben evaluarse con cautela en todas las orientaciones por encima de los 2000 m aproximadamente. Las placas de viento pueden ser desencadenadas al paso de un montañero y alcanzar un tamaño grande.",
+ "manto": "La nieve reciente de los últimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima de los 2000m, formándose placas de viento en todas las orientaciones. En cotas bajas y fondos de valle el viento apenas ha afectado a la nieve reciente depositada de las últimas nevadas.\nEl manto de nieve es continuo desde los 1000m, encontramos espesores de 70-90cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos, aunque el espesor medio ronda los 100cm. No se aprecian diferencias de espesores entre umbrías y solanas.\nPara mañana con la subida de temperaturas se espera que se produzca una importante humidificación en el manto en todas las alturas y especialmente en orientaciones sures y oestes",
+ "consejo": "Esperamos un aumento en la actividad de avalanchas húmedas. Las temperaturas cálidas favorecerán el desencadenamiento de placas.\nEvita pendientes inclinadas y  terreno abierto.\nPresta especial atención en los cambios de manto fino a manto grueso.\nEvita exponerte a terreno con peligro de aludes desde laderas superiores. Se esperan aludes naturales.",
+ "tendencia": {
+  "tipo": "decreasing",
+  "texto": "A consecuencia del aumento de la temperatura diurna, progresivo descenso del peligro de aludes.",
+  "fecha": "2026-12-25"
+ },
+ "tiempo": {
+  "tmax": 6,
+  "tmin": -3,
+  "cielo": "Cubierto",
+  "nieve": 0.0,
+  "viento": 12,
+  "rachas": 32,
+  "prob": 0,
+  "fuente": "Open-Meteo"
+ },
+ "tiempo_de": "2026-12-23"
+}
