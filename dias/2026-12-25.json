@@ -1,0 +1,77 @@
+{
+ "fecha": "2026-12-25",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-24T16:00:00Z",
+ "max": 3,
+ "niveles": [
+  {
+   "nivel": 2,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": "2000"
+  },
+  {
+   "nivel": 3,
+   "periodo": "all_day",
+   "desde": "2000",
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "NE"
+   ],
+   "periodo": "all_day",
+   "tamano": 3,
+   "frecuencia": "some",
+   "estabilidad": "poor",
+   "clase": "slab",
+   "nivel": 3,
+   "desde": "2000",
+   "hasta": null
+  },
+  {
+   "tipo": "wet_snow",
+   "orientaciones": [
+    "E",
+    "SE",
+    "SW",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 2,
+   "frecuencia": "few",
+   "estabilidad": "very_poor",
+   "clase": "loose",
+   "nivel": 2,
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "titular": "Con el aumento de la temperatura, la probabilidad de desencadenamiento de aludes de nieve húmeda aumentará sobre todo en las laderas solanas inclinadas.",
+ "actividad": "Con el aumento de la temperatura diurna y la radiación solar, en el transcurso de la jornada el peligro de aludes de nieve húmeda aumentará al grado 3 (notable). En particular en las laderas solanas inclinadas, son probables avalanchas de placa húmeda de tamaño mediano en todas las cotas. Además son de esperar aludes de deslizamiento basal en cualquier momento.\nLas acumulaciones de nieve venteada deben evaluarse con cautela sobre todo en laderas umbrías inclinadas por encima de los 2000 m aproximadamente. Las placas de viento pueden ser desencadenadas al paso de un montañero y alcanzar un tamaño mediano. Los aludes pueden, de manera aislada, desprenderse por las capas más profundas y alcanzar tamaños bastante grandes en particular en las zonas umbrías y protegidas del viento. Los lugares peligrosos por aludes de nieve seca se encuentran sobre todo en las transiciones de manto delgado a grueso, como por ejemplo en la entrada de canales y cubetas y cerca de collados y cordales.",
+ "manto": "El manto de nieve es continuo desde los 1000m, encontramos espesores de 70-90cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos, aunque el espesor medio ronda los 100cm.\nLa gran cantidad de nieve reciente de los últimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima de los 1800 m, formándose placas de viento en todas las orientaciones. Las placas situadas en laderas soleadas, tienden a la estabilización, aunque aun pueden permanecer reactivas en laderas umbrías y producir aludes de nieve seca.  Aquí, localmente, estas placas reposan sobre costras degradadas que presentan cristales angulosos bajo la misma. Las podemos encontrar preferentemente en aquellos lugares de mantos muy delgados de base lisa.\nCon la subida de temperaturas, la nieve en laderas soleadas ha iniciado los procesos de fusión-rehielo, y encontramos costras poco portantes y nieve húmeda en las horas centrales del día.",
+ "consejo": "Presta especial atención en los cambios de manto fino a manto grueso en terrenos umbríos.\nEvita exponerte a laderas inclinadas y soleadas, sobre todo cuando la radiación solar sea intensa.",
+ "tendencia": {
+  "tipo": "decreasing",
+  "texto": "Con la radiación y el calentamiento, la actividad de aludes ha disminuido solo lentamente.",
+  "fecha": "2026-12-26"
+ },
+ "tiempo": {
+  "tmax": 8,
+  "tmin": 1,
+  "cielo": "Cubierto",
+  "nieve": 0.0,
+  "viento": 8,
+  "rachas": 19,
+  "prob": 0,
+  "fuente": "Open-Meteo"
+ },
+ "tiempo_de": "2026-12-24"
+}
