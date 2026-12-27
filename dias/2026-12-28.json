@@ -1,0 +1,63 @@
+{
+ "fecha": "2026-12-28",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-27T16:00:00Z",
+ "max": 3,
+ "niveles": [
+  {
+   "nivel": 2,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": "2000"
+  },
+  {
+   "nivel": 3,
+   "periodo": "all_day",
+   "desde": "2000",
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 3,
+   "frecuencia": "some",
+   "estabilidad": "poor",
+   "clase": "slab",
+   "nivel": 3,
+   "desde": "2000",
+   "hasta": null
+  }
+ ],
+ "titular": "Las nuevas y las antiguas acumulaciones de nieve venteada representan la principal fuente de peligro.",
+ "actividad": "Las nuevas y las antiguas acumulaciones de nieve venteada deben evaluarse con cautela en todas las orientaciones por encima de los 2000 m aproximadamente. Las placas de viento pueden ser desencadenadas al paso de un montañero y alcanzar un tamaño mediano. Los aludes pueden, de manera aislada, desprenderse por las capas más profundas y alcanzar tamaños grandes en particular en las zonas umbrías y protegidas del viento. Los lugares peligrosos por aludes de nieve seca se encuentran sobre todo en las transiciones de manto delgado a grueso, como por ejemplo en la entrada de canales y cubetas y cerca de collados y cordales.",
+ "manto": "El manto de nieve es continuo desde los 1200m, encontramos espesores de 50-70cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos, aunque el espesor medio a 2000m ronda los 100cm .\nLa gran cantidad de nieve reciente de los últimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima de los 1800 m, formándose placas de viento en todas las orientaciones. Las placas antiguas situadas en laderas soleadas se han estabilizado ya, aquí la nieve se ha humedecido los últimos días y se ha encostrado. En las laderas umbrías en cotas altas, las placas localmente reposan sobre niveles inestables persistentes, preferentemente en lugares de mantos muy delgados de base lisa.\nLas nuevas placas de viento que se irán formando se depositarán sobre un manto en proceso de rehielo, y de forma más localizada sobre las antiguas placas en proceso de estabilización.",
+ "consejo": "Evita acumulaciones recientes , especialmente cerca de crestas, cambios de pendiente y terreno inclinado.\nPresta especial atención en los cambios de manto fino a manto grueso en terrenos umbríos.",
+ "tendencia": {
+  "tipo": "steady",
+  "texto": "El viento soplará en muchos sectores fuerte. El peligro de aludes de placa no disminuirá aún.",
+  "fecha": "2026-12-29"
+ },
+ "tiempo": {
+  "tmax": 2,
+  "tmin": -2,
+  "cielo": "Llovizna",
+  "nieve": 0.0,
+  "viento": 17,
+  "rachas": 55,
+  "prob": 90,
+  "fuente": "Open-Meteo"
+ },
+ "tiempo_de": "2026-12-27"
+}
