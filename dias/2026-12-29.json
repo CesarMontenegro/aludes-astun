@@ -1,0 +1,79 @@
+{
+ "fecha": "2026-12-29",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-28T17:03:30Z",
+ "max": 2,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": "2200"
+  },
+  {
+   "nivel": 2,
+   "periodo": "all_day",
+   "desde": "2200",
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "N",
+    "E",
+    "NW",
+    "SE",
+    "SW",
+    "NE",
+    "S",
+    "W"
+   ],
+   "periodo": "all_day",
+   "tamano": 2,
+   "frecuencia": "few",
+   "estabilidad": "poor",
+   "clase": "slab",
+   "nivel": 2,
+   "desde": "2200",
+   "hasta": null
+  },
+  {
+   "tipo": "persistent_weak_layers",
+   "orientaciones": [
+    "N",
+    "NW",
+    "NE"
+   ],
+   "periodo": "all_day",
+   "tamano": 3,
+   "frecuencia": "few",
+   "estabilidad": "poor",
+   "clase": "slab",
+   "nivel": 2,
+   "desde": "2200",
+   "hasta": null
+  }
+ ],
+ "titular": "Las nuevas y las antiguas acumulaciones de nieve venteada representan la principal fuente de peligro.",
+ "actividad": "Las acumulaciones de nieve venteada se encuentran en todas las orientaciones. Estas deberían evaluarse con cautela especialmente en laderas muy empinadas. Los aludes en estos sectores son solo de tamaño pequeño pero fácilmente pueden ser desencadenados por un solo montañero.\nPor encima de los 2300 m aproximadamente, en las zonas umbrías y protegidas del viento: Las placas de viento a veces inestables se encuentran encima de un manto de nieve antigua débilmente unido. En las capas profundas del manto de nieve hay capas débiles de cristales facetados. De manera aislada, los aludes pueden desencadenarse por la nieve antigua y alcanzar tamaños grandes de manera aislada. Los lugares peligrosos por aludes de nieve seca se encuentran sobre todo en las transiciones de manto delgado a grueso, como por ejemplo en la entrada de canales y cubetas y cerca de collados y cordales.\nCon la subida de la temperatura diurna y la radiación solar, son probables numerosas purgas de nieve húmeda de tamaño pequeño por debajo de los 2400 m aproximadamente.",
+ "manto": "El manto de nieve es continuo desde los 1200m, encontramos espesores de 50-70cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos, aunque el espesor medio a 2000m ronda los 100cm.\nLa gran cantidad de nieve reciente de los últimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima del límite del bosque, formándose placas de viento en todas las orientaciones y dejando un manto compactado en general.\nEn solanas, las placas antiguas situadas se han estabilizado ya, aquí la nieve se ha humedecido los últimos días y durante la última noche no ha habido rehielo. En cotas medias y bajas el manto se encuentran húmedo hasta la base.\nEn las laderas umbrías por encima de los 2200m, las placas localmente reposan sobre niveles inestables persistentes formadas por cristales facetados de baja cohesión, preferentemente en lugares de mantos muy delgados de base lisa donde todavía se mantienen reactivas a los test de estabilidad y que han dado lugar a actividad de aludes naturales.",
+ "consejo": "Evita acumulaciones recientes , especialmente cerca de crestas, cambios de pendiente y terreno inclinado.\nPresta especial atención en los cambios de manto fino a manto grueso en terrenos umbríos.",
+ "tendencia": {
+  "tipo": "steady",
+  "texto": "El peligro de aludes de placa no disminuirá aún.",
+  "fecha": "2026-12-30"
+ },
+ "tiempo": {
+  "tmax": 4,
+  "tmin": -4,
+  "cielo": "Cubierto",
+  "nieve": 0.0,
+  "viento": 9,
+  "rachas": 26,
+  "prob": 0,
+  "fuente": "Open-Meteo"
+ },
+ "tiempo_de": "2026-12-29"
+}
