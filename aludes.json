@@ -1,71 +1,8 @@
 {
- "at": "2026-12-29T01:14:43Z",
+ "at": "2026-12-29T22:49:46Z",
  "zona": "Aspe-Somport",
  "region": "ES-AR-03",
  "detalle": {
-  "2026-12-27": {
-   "fecha": "2026-12-27",
-   "zona": "Aspe-Somport",
-   "publicado": "2026-12-26T16:00:00Z",
-   "max": 3,
-   "niveles": [
-    {
-     "nivel": 2,
-     "periodo": "all_day",
-     "desde": null,
-     "hasta": "2000"
-    },
-    {
-     "nivel": 3,
-     "periodo": "all_day",
-     "desde": "2000",
-     "hasta": null
-    }
-   ],
-   "problemas": [
-    {
-     "tipo": "wind_slab",
-     "orientaciones": [
-      "N",
-      "E",
-      "NW",
-      "SE",
-      "SW",
-      "NE",
-      "S",
-      "W"
-     ],
-     "periodo": "all_day",
-     "tamano": 3,
-     "frecuencia": "some",
-     "estabilidad": "poor",
-     "clase": "slab",
-     "nivel": 3,
-     "desde": "2000",
-     "hasta": null
-    }
-   ],
-   "titular": "Las nuevas y las antiguas acumulaciones de nieve venteada representan la principal fuente de peligro.",
-   "actividad": "En el transcurso de la jornada , con la nieve reciente y el viento fuerte del noroeste , se formarán placas de viento adicionales sobre todo en las laderas orientadas a sur y este. Las nuevas y las antiguas acumulaciones de nieve venteada deben evaluarse con cautela en todas las orientaciones por encima de los 2000 m aproximadamente. Las placas de viento pueden ser desencadenadas al paso de un montañero y alcanzar un tamaño mediano. Los aludes pueden, de manera aislada, desprenderse por las capas más profundas y alcanzar tamaños grandes en particular en las zonas umbrías y protegidas del viento. Los lugares peligrosos por aludes de nieve seca se encuentran sobre todo en las transiciones de manto delgado a grueso, como por ejemplo en la entrada de canales y cubetas y cerca de collados y cordales.",
-   "manto": "El manto de nieve es continuo desde los 1000m, encontramos espesores de 70-90cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos, aunque el espesor medio ronda los 100cm.\nLa gran cantidad de nieve reciente de los últimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima de los 1800 m, formándose placas de viento en todas las orientaciones. Las placas antiguas situadas en laderas soleadas se han estabilizado ya, aquí la nieve se ha humedecido los últimos días y tenderá a encostrarse mañana. En las laderas umbrías, las placas localmente reposan sobre niveles inestables persistentes, preferentemente en lugares de mantos muy delgados de base lisa.\nLas nuevas placas de viento que se irán formando durante la jornada se depositarán sobre un manto en proceso de rehielo, y de forma más localizada sobre las antiguas placas en proceso de estabilización.",
-   "consejo": "Evita acumulaciones recientes , especialmente cerca de crestas, cambios de pendiente y terreno inclinado.\nPresta especial atención en los cambios de manto fino a manto grueso en terrenos umbríos.",
-   "tendencia": {
-    "tipo": "steady",
-    "texto": "El viento soplará en muchos sectores fuerte. El peligro de aludes de placa no disminuirá aún.",
-    "fecha": "2026-12-28"
-   },
-   "tiempo": {
-    "tmax": 3,
-    "tmin": -4,
-    "cielo": "Nevadas",
-    "nieve": 0.4,
-    "viento": 27,
-    "rachas": 65,
-    "prob": 93,
-    "fuente": "Open-Meteo"
-   },
-   "tiempo_de": "2026-12-26"
-  },
   "2026-12-28": {
    "fecha": "2026-12-28",
    "zona": "Aspe-Somport",
@@ -207,59 +144,123 @@
     "fuente": "Open-Meteo"
    },
    "tiempo_de": "2026-12-29"
+  },
+  "2026-12-30": {
+   "fecha": "2026-12-30",
+   "zona": "Aspe-Somport",
+   "publicado": "2026-12-29T16:00:00Z",
+   "max": 1,
+   "niveles": [
+    {
+     "nivel": 1,
+     "periodo": "all_day",
+     "desde": null,
+     "hasta": null
+    }
+   ],
+   "problemas": [
+    {
+     "tipo": "wet_snow",
+     "orientaciones": [
+      "W",
+      "E",
+      "SE",
+      "S",
+      "SW"
+     ],
+     "periodo": "all_day",
+     "tamano": 1,
+     "frecuencia": "few",
+     "estabilidad": "poor",
+     "clase": "loose",
+     "nivel": 1,
+     "desde": null,
+     "hasta": "2200"
+    }
+   ],
+   "titular": "Con el enfriamiento la situación de aludes es generalmente favorable.",
+   "actividad": "El enfriamiento nocturno será bastante bueno. La superficie del manto de nieve se volverá a helar para formar una costra portante y no se ablandará. Con el enfriamiento, el peligro de aludes de nieve húmeda disminuirá al grado 1 \"débil\". Son posibles solo de manera aislada avalanchas de deslizamiento basal y purgas de tamaño pequeño.",
+   "manto": "El manto de nieve es continuo desde los 1300m, encontramos espesores de 40-60cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos, aunque el espesor medio a 2000m ronda los 80cm .\nLa gran cantidad de nieve reciente de los últimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima de los 1800 m, formándose placas de viento en todas las orientaciones, que ya se encuentran en general estabilizadas.\nLas temperaturas suaves y la precipitación líquida a cota alta ha formado una costra de lluvia engelante superficial en todas las cotas y orientaciones.",
+   "consejo": "Debido a la costra dura hay el peligro de resbalar y caer en muchos puntos.",
+   "tendencia": {
+    "tipo": "increasing",
+    "texto": "Con las precipitaciones, progresivo aumento del peligro de aludes de nieve seca.",
+    "fecha": "2026-12-31"
+   },
+   "tiempo": {
+    "tmax": 6,
+    "tmin": -2,
+    "cielo": "Cubierto",
+    "nieve": 0.0,
+    "viento": 12,
+    "rachas": 27,
+    "prob": 38,
+    "fuente": "Open-Meteo"
+   },
+   "tiempo_de": "2026-12-29"
   }
  },
  "futuro": [
   {
-   "fecha": "2026-12-30",
-   "tiempo": {
-    "tmax": 5,
-    "tmin": -3,
-    "cielo": "Cubierto",
-    "nieve": 0.0,
-    "viento": 11,
-    "rachas": 21,
-    "prob": 38
-   }
-  },
-  {
    "fecha": "2026-12-31",
    "tiempo": {
-    "tmax": -1,
-    "tmin": -4,
+    "tmax": 0,
+    "tmin": -3,
     "cielo": "Nevadas",
-    "nieve": 7.9,
-    "viento": 18,
-    "rachas": 60,
-    "prob": 80
+    "nieve": 6.5,
+    "viento": 21,
+    "rachas": 55,
+    "prob": 83
    }
   },
   {
    "fecha": "2027-01-01",
    "tiempo": {
-    "tmax": 3,
+    "tmax": 1,
     "tmin": -3,
     "cielo": "Nevadas",
-    "nieve": 2.4,
-    "viento": 15,
-    "rachas": 54,
-    "prob": 62
+    "nieve": 2.9,
+    "viento": 12,
+    "rachas": 41,
+    "prob": 89
    }
   },
   {
    "fecha": "2027-01-02",
    "tiempo": {
-    "tmax": 1,
+    "tmax": 2,
     "tmin": -3,
-    "cielo": "Chubascos",
-    "nieve": 10.6,
+    "cielo": "Nevadas",
+    "nieve": 2.8,
+    "viento": 14,
+    "rachas": 56,
+    "prob": 99
+   }
+  },
+  {
+   "fecha": "2027-01-03",
+   "tiempo": {
+    "tmax": -2,
+    "tmin": -6,
+    "cielo": "Chubascos de nieve",
+    "nieve": 11.3,
     "viento": 19,
-    "rachas": 79,
-    "prob": 88
+    "rachas": 66,
+    "prob": 100
    }
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-30",
+   "max": 1,
+   "niveles": [
+    1
+   ],
+   "nieve": 0.0,
+   "tmax": 6,
+   "tmin": -2
+  },
   {
    "fecha": "2026-12-29",
    "max": 2,

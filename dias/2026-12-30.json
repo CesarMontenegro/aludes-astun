@@ -1,0 +1,54 @@
+{
+ "fecha": "2026-12-30",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-29T16:00:00Z",
+ "max": 1,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wet_snow",
+   "orientaciones": [
+    "W",
+    "E",
+    "SE",
+    "S",
+    "SW"
+   ],
+   "periodo": "all_day",
+   "tamano": 1,
+   "frecuencia": "few",
+   "estabilidad": "poor",
+   "clase": "loose",
+   "nivel": 1,
+   "desde": null,
+   "hasta": "2200"
+  }
+ ],
+ "titular": "Con el enfriamiento la situación de aludes es generalmente favorable.",
+ "actividad": "El enfriamiento nocturno será bastante bueno. La superficie del manto de nieve se volverá a helar para formar una costra portante y no se ablandará. Con el enfriamiento, el peligro de aludes de nieve húmeda disminuirá al grado 1 \"débil\". Son posibles solo de manera aislada avalanchas de deslizamiento basal y purgas de tamaño pequeño.",
+ "manto": "El manto de nieve es continuo desde los 1300m, encontramos espesores de 40-60cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos, aunque el espesor medio a 2000m ronda los 80cm .\nLa gran cantidad de nieve reciente de los últimos episodios ha sido redistribuida por el viento fuerte de componente norte, especialmente por encima de los 1800 m, formándose placas de viento en todas las orientaciones, que ya se encuentran en general estabilizadas.\nLas temperaturas suaves y la precipitación líquida a cota alta ha formado una costra de lluvia engelante superficial en todas las cotas y orientaciones.",
+ "consejo": "Debido a la costra dura hay el peligro de resbalar y caer en muchos puntos.",
+ "tendencia": {
+  "tipo": "increasing",
+  "texto": "Con las precipitaciones, progresivo aumento del peligro de aludes de nieve seca.",
+  "fecha": "2026-12-31"
+ },
+ "tiempo": {
+  "tmax": 6,
+  "tmin": -2,
+  "cielo": "Cubierto",
+  "nieve": 0.0,
+  "viento": 12,
+  "rachas": 27,
+  "prob": 38,
+  "fuente": "Open-Meteo"
+ },
+ "tiempo_de": "2026-12-29"
+}
