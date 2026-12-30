@@ -1,0 +1,63 @@
+{
+ "fecha": "2026-12-31",
+ "zona": "Aspe-Somport",
+ "publicado": "2026-12-30T16:00:00Z",
+ "max": 2,
+ "niveles": [
+  {
+   "nivel": 1,
+   "periodo": "all_day",
+   "desde": null,
+   "hasta": "1300"
+  },
+  {
+   "nivel": 2,
+   "periodo": "all_day",
+   "desde": "1300",
+   "hasta": null
+  }
+ ],
+ "problemas": [
+  {
+   "tipo": "wind_slab",
+   "orientaciones": [
+    "W",
+    "NE",
+    "E",
+    "SE",
+    "NW",
+    "N",
+    "S",
+    "SW"
+   ],
+   "periodo": "all_day",
+   "tamano": 2,
+   "frecuencia": "some",
+   "estabilidad": "poor",
+   "clase": "slab",
+   "nivel": 2,
+   "desde": "1300",
+   "hasta": null
+  }
+ ],
+ "titular": "En las laderas con acumulaciones de nieve venteada la situación de aludes es delicada en algunos lugares.",
+ "actividad": "La nieve reciente y la nieve venteada se depositarán encima de una costra en todas las orientaciones por encima de los 1300 m aproximadamente. El manto de nieve se volverá inestable en algunos lugares. Las nuevas acumulaciones de nieve venteada pueden desencadenarse fácilmente al paso de un solo montañero, especialmente en los márgenes. Sobre todo en canales y cubetas, y detrás de los cambios abruptos de pendiente y en las laderas inclinadas herbosas son probables avalanchas de tamaño pequeño y, localmente, mediano.",
+ "manto": "Para las próximas 24h esperamos nuevas nevadas que pueden acumular hasta unos 25cm cuanto más cerca de la divisoria acompañada de fuertes vientos de W y NW que redistribuirán la nieve reciente formando nuevas placas. Esta nieve nueva se depositara sobre un manto encostrado en general en todas las orientaciones y altitudes.\nEl manto de nieve es continuo desde los 1300m, con espesores de 40-60cm a 1500m, mientras que en cotas altas es muy irregular debido al efecto el viento. Podemos encontrar acumulaciones de 150cm en sotaventos y en zonas protegidas, aunque el espesor medio ronda los 80cm a 2000m.\nLas placas de viento viejas se encuentran en general estabilizadas, pero se formarán nuevas placas de viento que serán reactivas a las sobrecargas por la base desfavorable sobre la que se van a acumular.",
+ "consejo": "Ten en cuenta que durante el día aumentará el peligro por las placas de nieve reciente.\nEs probable que se formen nuevas placas de viento, observa con atención los cambios en la condiciones.\nEvita pendientes inclinadas y  terreno abierto durante la nevada. La reducida visibilidad hace difícil detectar las zonas peligrosas.",
+ "tendencia": {
+  "tipo": "increasing",
+  "texto": "Con las precipitaciones, progresivo aumento del peligro de aludes.",
+  "fecha": "2027-01-01"
+ },
+ "tiempo": {
+  "tmax": 1,
+  "tmin": -4,
+  "cielo": "Nevadas",
+  "nieve": 6.8,
+  "viento": 25,
+  "rachas": 66,
+  "prob": 98,
+  "fuente": "Open-Meteo"
+ },
+ "tiempo_de": "2026-12-30"
+}
